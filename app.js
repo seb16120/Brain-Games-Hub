@@ -2,7 +2,7 @@ const games = [
   {
     name: "Bingo Réversible",
     description: "Un bingo tactique où chaque choix peut renverser le cours de la partie.",
-    tags: ["Tactique", "Created in a Korean Brain Show"],
+    tags: ["Tactique", "PvP online", "Created in a Korean Brain Show"],
     icon: "↔",
     accent: "#6c45db",
     url: "https://seb16120.github.io/bingo-reversible/",
@@ -10,7 +10,7 @@ const games = [
   {
     name: "Elite Pixel Art",
     description: "Créez et explorez un univers rétro, pixel après pixel.",
-    tags: ["Créativité", "Created in a Korean Brain Show"],
+    tags: ["Créativité", "PvP online", "Created in a Korean Brain Show"],
     icon: "▦",
     accent: "#e05f5f",
     url: "https://seb16120.github.io/Elite-Pixel-Art/",
@@ -18,7 +18,7 @@ const games = [
   {
     name: "Lucky 21",
     description: "Mémorisez les cartes et tentez d’approcher le nombre parfait.",
-    tags: ["Cartes", "Mémoire", "Created in a Korean Brain Show"],
+    tags: ["Cartes", "Mémoire", "PvP online", "Created in a Korean Brain Show"],
     icon: "♠",
     accent: "#208b73",
     url: "https://seb16120.github.io/Lucky-21/",
@@ -34,7 +34,7 @@ const games = [
   {
     name: "Otrio",
     description: "Alignez les formes, bloquez vos adversaires et maîtrisez la grille.",
-    tags: ["Tactique"],
+    tags: ["Tactique", "PvP online"],
     icon: "◎",
     accent: "#3477cf",
     url: "https://seb16120.github.io/otrio-web/",
