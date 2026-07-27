@@ -2,6 +2,8 @@
 
 Portail statique qui rassemble les jeux de la collection Brainy Games Hub.
 
+**[Ouvrir Brainy Games Hub](https://seb16120.github.io/Brain-Games-Hub/)**
+
 ## Architecture commune
 
 BGW-P1 est terminé. Le portail possède désormais :
