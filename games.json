@@ -38,9 +38,9 @@
     },
     {
       "id": "memory-9-poker",
-      "name": "Memory 9 Poker",
-      "repository": "seb16120/memory_9_poker",
-      "public_url": "https://seb16120.github.io/memory_9_poker/",
+      "name": "Memory Poker",
+      "repository": "seb16120/memory-poker",
+      "public_url": "https://seb16120.github.io/memory-poker/",
       "integration_status": "not-started"
     }
   ]
