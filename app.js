@@ -39,6 +39,14 @@ const games = [
     accent: "#3477cf",
     url: "https://seb16120.github.io/otrio-web/",
   },
+  {
+    name: "Memory 9 Poker",
+    description: "Mémorisez neuf cartes et composez la meilleure main de poker en duel sur le même écran.",
+    tags: ["Cartes", "Mémoire", "PvP local"],
+    icon: "♦",
+    accent: "#8b6427",
+    url: "https://seb16120.github.io/memory_9_poker/",
+  },
 ];
 
 const gamesGrid = document.querySelector("#games-grid");
